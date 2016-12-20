@@ -4,6 +4,16 @@
 
 ##TBZ Modul 306
 
+##Technische Details
+
+###Programmiersprache
+
+###Programmiertool
+
+###Kompatibilität
+
+###Datenbank
+
 ##Journale
 
 * Florian Becher: 
