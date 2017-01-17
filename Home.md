@@ -8,10 +8,10 @@ FitnessV ist ein Prototyp einer Applikation. Wie man schon aus dem Wort FitnessV
 ##TBZ Modul 306
 Wir sind vier Lernende der Technischen Berufsschule Zürich und haben den Auftrag bekommen, im Modul 306(IT - Kleinprojekt abwickeln) ein Protoyp zu realisiern. Hier fokussieren wir uns aber besonders auf die Planung.
 Die wichtigen fünf Schritte dieser Realisierung sind: 
--Start 
--Planung
--Diagnose
--Abschluss
+* -Start 
+* -Planung
+* -Diagnose
+* -Abschluss
 
 
 
