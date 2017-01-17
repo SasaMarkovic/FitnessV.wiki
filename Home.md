@@ -27,3 +27,11 @@ Code Conventions sind wichtig für jede Applikation. Sie verbessern außerdem di
 * Floriana Gashi: 
 * Sasa Markovic: 
 * Olivia Pawlowitz: 
+
+
+## Beteiligung bei jedem Release
+
+Release 1: Floriana: 20%, Sasa: 25%, Florian: 30%, Olivia: 25%
+Release 2: Floriana: 30%, Sasa: 20%, Florian: 20%, Olivia: 30%
+Release 3: Floriana: 25%, Sasa: 30%, Florian: 25%, Olivia: 20%
+
