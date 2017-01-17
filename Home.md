@@ -14,7 +14,8 @@ Der Protoyp wird von dem Entwicklerteam in der Objektorientierten Programmierspr
 
 ###Programmiertool
 
-###Codeconvention
+###Code Convention
+Code Conventions sind wichtig für jede Applikation. Sie verbessern außerdem die Lesbarkeit von Software-Artefakten.
 
 ###Kompatibilität
 
