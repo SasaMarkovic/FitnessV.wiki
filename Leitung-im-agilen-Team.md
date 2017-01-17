@@ -1,4 +1,3 @@
-# Leitung im agilen Team
 ## Projektleiter (klassische Projektmanagement-Methode)
 Im Rahmen der Projektplanung sind die Hauptaufgaben des Projektleiters der klassischen Projektmanagement-Methode in der Ressourcen- und Budgetplanung sowie in der Festlegung der Ziele des Projekts.
 Der Projektleiter in der klassischen PM-Methode definiert das Projekt, respektive definiert die Ziele des Projekts und managt die Organisation im Team.
