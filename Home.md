@@ -32,7 +32,7 @@ Code Conventions sind wichtig für jede Applikation. Sie verbessern außerdem di
 ##Journale
 
 * Florian Becher: 
-* Floriana Gashi: 
+* Floriana Gashi: [Lernjournal](https://github.com/SasaMarkovic/FitnessV/wiki/Lernjournal-Floriana)
 * Sasa Markovic: 
 *  Olivia Pawlowitz [Lernjournal](https://github.com/SasaMarkovic/FitnessV/wiki/Lernjournal-Olivia)
 
