@@ -1,3 +1,5 @@
+#Das ist die Spoiler Page, mehr in der Sidebar
+
 #Was ist FitnessV?
 
 FitnessV ist ein Prototyp einer Applikation. Wie man schon aus dem Wort FitnessV herauslesen kann, handelt es sich hier um eine Fitness Applikation. User können hier ihre Nährwerte eintragen und somit wird der tägliche Kalorienzufluss ausgewertet und angezeigt. Über eine längere Zeit, kann der Benutzer sehen, wie sich sein Ess-Verhalten verändert hat, anhand mehrerer Grafiken. Ausserdem hat er die Möglichkeit sich seinen BMI(Body-Mass-Index) ausrechnen zu lassen. 
