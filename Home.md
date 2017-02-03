@@ -34,7 +34,7 @@ Code Conventions sind wichtig für jede Applikation. Sie verbessern außerdem di
 * Florian Becher: 
 * Floriana Gashi: 
 * Sasa Markovic: 
- [Lernjournal Olivia](https://github.com/SasaMarkovic/FitnessV.wiki.git)
+*  Olivia Pawlowitz[Lernjournal Olivia](https://github.com/SasaMarkovic/FitnessV.wiki.git)
 
 ## Beteiligung bei jedem Release
 
