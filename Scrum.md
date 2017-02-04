@@ -13,9 +13,27 @@
 
 ### Was lief gut?
 
+* Alle Dokumente gut fertig gebracht (Olivia)
+
+* Kommunikation zwischen den Teammitgliedern war gut (Floriana)
+
+* Scrum Prozess wurde strikt befolgt (Sasa)
+
+* Vor dem Sprint wurde alles schön vorbereitet, dass man wenig Altlasten hatte (Florian)
+
 ### Was lief schlecht?
 
+* Viel zuhause, wenig in der Stunde (Floriana)
+
+* Targetprocess wird wenig beachtet (Sasa)
+
+* Dokumente immer mit 4 Augen anschauen (Alle)
+
 ### Wie geht's weiter?
+
+* Wir fokussieren uns mehr auf die Arbeit in der Stunde, weil man da jedes Teammitglied bei Fragen fragen kann.
+
+* Die Dokumente in der Form eines Reviews kontrollieren lassen (natürlich ohne Dokument für das Review).
 
 ## 09. Januar (Release-RKW02)
 
