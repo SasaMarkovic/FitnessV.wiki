@@ -19,7 +19,7 @@ Der Protoyp wird von dem Entwicklerteam in der Objektorientierten Programmierspr
 
 * Florian Becher: 
 * Floriana Gashi: [Lernjournal](https://github.com/SasaMarkovic/FitnessV/wiki/Lernjournal-Floriana)
-* Sasa Markovic: 
+* Sasa Markovic: [Lernjournal](Lernjournal Sasa)
 *  Olivia Pawlowitz [Lernjournal](https://github.com/SasaMarkovic/FitnessV/wiki/Lernjournal-Olivia)
 
 ## Beteiligung bei jedem Release
