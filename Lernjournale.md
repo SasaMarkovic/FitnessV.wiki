@@ -2,5 +2,5 @@
 
 * Florian Becher: 
 * Floriana Gashi: [Lernjournal](https://github.com/SasaMarkovic/FitnessV/wiki/Lernjournal-Floriana)
-* Sasa Markovic: 
-*  Olivia Pawlowitz [Lernjournal](https://github.com/SasaMarkovic/FitnessV/wiki/Lernjournal-Olivia)
+* Sasa Markovic: [Lernjournal](Lernjournal Sasa)
+* Olivia Pawlowitz [Lernjournal](https://github.com/SasaMarkovic/FitnessV/wiki/Lernjournal-Olivia)
