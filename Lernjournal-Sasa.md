@@ -1,5 +1,7 @@
 # Einleitung
 
+In diesem Dokument werde ich alle meine Reflexionen und Arbeitsfortschritte des gesamten Modules dokumentieren. Dazu werde ich auch meine Probleme und Lernfortschritte bezüglich neuen Themen aufschreiben. Zum Schluss werde ich noch eine kleine Zusammenfassung schreiben und ein Fazit.
+
 # Thema/Modul
 
 # Arbeitstage
