@@ -30,18 +30,10 @@
 
 ## [Bibliothek Page](Bibliothek)
 
-# 9) Plug-Ins
-
-## [Plug-Ins Page](Plug Ins)
-
-# 10) Zusätzliche Softwares
+# 9) Zusätzliche Softwares
 
 ## [Zus. Softwares Pages](Zusätzliche Softwares)
 
-# 11) Lernjournale
+# 10) Lernjournale
 
 ## [Lernjournale Page](Lernjournale)
-
-# 12) Sonstiges
-
-## [Sonstiges Page](Sonstiges)
