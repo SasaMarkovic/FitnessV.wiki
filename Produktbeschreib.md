@@ -10,7 +10,7 @@ Windows
 Die zur Verfügung stehende Hardware ist der Aufgabe gewachsen. Das System wird nicht überfordert oder ist eingeschränkt. Im Falle einer vorzeitlichen Abbruchsituation kommt hier der Abbruchplan zum Einsatz. Vorhersehbare Probleme werden beseitigt, hierbei würde es sich in unserem Fall um den Abgabetermin handeln. 
 
 # Programmiersprache
-Das Team Bravo hat sich geeingt, mi Java zu programmieren.
+Das Team Bravo hat sich geeinigt, mit Java zu programmieren.
 
 # Entwicklungsumgebung
 Hier wird mit der Entwicklungsumgebung Eclipse entwickelt. Das Projekt und die Aufgaben beziehen sich auf das Team Bravo und keine weiteren. 
