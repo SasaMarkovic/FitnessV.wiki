@@ -1,4 +1,7 @@
 # Backend
+
+Da es im Github Wiki nicht möglich ist lokale Bilder zu verlinken, gibt es hier nur ein Klassendiagramm in sehr kurz und in Textform. Das richtige Klassendiagramm ist auf userer Dropbox.
+
 ## Model
 
 Im Model gibt es 2 Klassen:
