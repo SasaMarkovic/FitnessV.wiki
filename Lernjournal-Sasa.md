@@ -93,58 +93,78 @@ Heutige habe ich angefangen mit Florian die grobe Architektur des Prototypen auf
 
 Heute war ein eher stressiger Tag. Wir haben mit der Architektur sehr gestresst, weil wir so schnell wie möglich anfangen wollten (im Voraus). Wir hatten auch am Anfang Differenzen in der Sicht des Prototypen. Aber ich habe die Verantwortung als Scrum Masters übernommen und diese Differenzen durch ein spontanes Pokern aufgehoben und am Schluss waren alle zufrieden mit der Architektur (GUI und Backend).
 
-## 07.01.2017
-
-### Heutige Arbeit
-
-### Gelernte Themen
-
-### Reflexion
-
-## 08.01.2017
-
-### Heutige Arbeit
-
-### Gelernte Themen
-
-### Reflexion
-
 ## 10.01.2017
 
 ### Heutige Arbeit
 
+Die Ferien sind vorbei, und wir mussten wieder in das Projekt reinkommen, weil viele unserer Mitglieder am WeeklyScrum auf Skype nicht da waren. Heute ist natürlich das ende des Realeses. Wir haben alle unsere Dinge aufgezeigt und bemerkt, dass das Github noch unvollständig ist, deswegen es eine Altlast im letzten Release sein wird. Das was im Github gefehlt hat, war der Spoiler des Projektes und das .gitignore. Dazu haben wir den nächsten Sprint/Release geplant, eine Retro-Runde gestartet und am Ende dann noch gepokert.
+
 ### Gelernte Themen
 
+-
+
 ### Reflexion
+
+Ich hatte allgemein heute sehr viel zu tun, was negativ war, weil ich auf weniger auf die Planung geachtet habe. Aber trotzdem haben mir die anderen Teammitglieder noch dabei geholfen. Wir hatten Probleme mit dem Targetprocess, respektive, dass das Burndown Chart irgendwie alles falsch anzeigt, obwohl alle Daten richtig waren (Datum etc.).
 
 ## 17.01.2017
 
 ### Heutige Arbeit
 
+Heute habe ich hauptsächlich mit programmiert und mich mit den Fragen der Teammitglieder beschäftigt. Ich habe mir verschiedene Lösungsansätze im Internet angeschaut und bin auf den Entschluss gekommen, mit JFreeChart die Diagramme zu erstellen, den Code allgemein in MVC zu erstellen und habe Floriana und Olivia vorgeschlagen den Anfang des GUIs zu erstellen, natürlich mit JAVAFX.
+
 ### Gelernte Themen
 
+* Grundlagen JavaFX
+
 ### Reflexion
+
+Programmieren an sich ist nie schwer, sondern der Algorythmus dahinter. Ich hatte am Anfang Probleme JavaFX zu verstehen und die Formel des Kalorienvebrauchs. Jedoch hat mir dabei mein alter Sek Sportlehrer geholfen (beim Kalorienverbrauch) und meine Fragen bezüglich JavaFX habe ich einfach gegoogled und einige Lösungsvorschläge so gefunden. Ansonsten verlief der Tag relativ ruhig.
 
 ## 24.01.2017
 
 ### Heutige Arbeit
 
+Heute sind die mündlichen Prüfungen. Wir haben uns alle so gut wie möglich darauf vorbereitet und waren so zusagen standfest. Jedoch kam Herr Frey am Anfang der Lektion mit den Fragen der agilen Methoden, was uns alle richtig aufgeregt hat, weil wir extra alles gelernt haben. Dazu habe ich heute 80% der Software zusammen mit dem GUI Team fertig gestellt.
+
+Dazu haben wir besprochen, die Präsentationen in ein Video umgewandelt wird, was zu einem Einschub eines Release führte und wir noch einen kurzen Release planten.
+
 ### Gelernte Themen
 
+-
+
 ### Reflexion
+
+Der Tag heute verlief sehr stressig, weil wir die agilen Fragen erst heute bekommen haben. Wir hatten aber nur noch eine Stunde Zeit diese zu bearbeiten, was mir und den anderen stressig war. Dazu musste ich noch das Programm fertig schreiben, was mir noch einen Hieb von "Stress" gegeben hat. Jedoch am Ende des Tages verlief alles gut. Ich hatte in der mündlichen Prüfung eine 4.6, was eigentlich nicht schlecht ist, jedoch hätte ich mehr erwartet von mir selber. Nichts desto trotz habe ich 80% der Software fertig gestellt, was sehr positiv ist!.
 
 ## 31.01.2017 - 04.02.2017
 
 ### Arbeit
 
+Der letzte Release war der stressigste Release. Wir alle mussten alle unsere Tasks fertig stellen, alle Programmierarbeiten fertig stellen und ich musste am Schluss ein Video zusammenschneiden. Die Woche war relativ stressig, weil ich parallel zur Schularbeit noch krank war. Doch am Ende haben wir alles erledigt und waren froh, dass wir alles erledigt haben.
+
 ### Gelernte Themen
+
+* Video schneiden mit Sony Vegas Pro (bedanke mich noch bei Phong!)
 
 ### Reflexion
 
+Diese Woche war relativ stressig für alle von uns (naja nicht ganz alle). Wir haben alles ordnungsgemäß fertigstellen. Jedoch hat mich ein Punkt an dieser Woche gestört. Eine Person im Team hat seine Tasks entweder Last-Minute fertig gestellt und so einen blockierenden Task erstellt oder die Arbeit ignoriert oder auch gar nicht gemacht. Ich konnte mir in dieser Woche so was nicht leisten und habe deswegen alles mit den anderen zwei Mitarbeitern getan.
+
 # Zusammenfassung
 
-# Gelernte Dinge Zusammenfassung
+Das Projekt an sich war ein Erfolg. Wir haben uns immer an die Termine gehalten und unsere Tasks erledigt. Es gab manchmal ein paar Differenzen im Team bezüglich der Aufteilung der Arbeit, jedoch im Endeffekt war es wichtig, dass das Projekt erfolgreich abgeschlossen wurde. Mein Team und ich denken, unser Prototype und "Werbe"Video könnte die Stakeholder, Manager und Interessenten beeindrucken und für uns gewinnen. Desweiteren habe ich extra dafür gesorgt, dass der Scrum Prozess eingehalten wird, weil sonst das Ziel dieses Projekt nicht erfüllt wäre.
 
 # Zusammenarbeit im Team
 
+Die Zusammenarbeit im Team war ein bisschen holprig. Am Anfang haben alle in etwa gleich viel getan und keiner hat sich beschwert. Jedoch im Laufe des Projektes habe ich bemerkt, dass eine gewisse Person seine Aufgaben aufschiebt und am Ende entweder ignoriert, "vergisst" oder einfach aus Prinzip nicht macht, weil es für ihn zu einfach ist. Ich habe mit der Person versucht zu reden, jedoch ohne Erfolg. Wenn ich im nächsten Projekt mit dieser Person wieder in einer Gruppe bin, werde ich dieser Person klar sagen, dass das so nicht geht, wenn er nichts tut, kann er das Projekt alleine machen! Ansonsten war ich mit den anderen zwei Teammitgliedern zufrieden, beide haben viel für das Projekt gemacht und waren eine grosse Stütze für mich als Scrum Master.
+
 # Funktion als Scrum Master
+
+Ich denke ich habe meine Hauptkompetenzen bezüglich meiner Ausbildung erreicht. Ich wollte schon immer in einem Projekt der Scrum Master sein und in diesem Projekt konnte ich dann auch mal einer sein. Ich glaube, ich habe meine Arbeit sehr gut gemacht, ich habe das Team zusammen gehalten, bei Differenzen im Team den "Erwachsenen" gespielt der einen Kompromiss gesucht hat und den Scrum Prozess mehr oder weniger nach der Literatur befolgt.
+
+In zukünftigen Projekten würde ich gerne wieder der Scrum Master sein, weil es mir Spass gemacht hat eine Führungsposition zu haben, weil ich so das Team in die richtige Richtung führen kann.
+
+# Fazit
+
+Mein Fazit für dieses Projekt ist, dass ein Projekt nie einfach ist, jedoch mit sehr viel Fleiss und Zusammenarbeit mit dem ganzen Team, kann man daraus ein harmonisches Projekt erstellen und so das Produkt so gut wie möglich machen!
