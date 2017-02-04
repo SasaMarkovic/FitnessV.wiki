@@ -4,17 +4,27 @@ In diesem Dokument werde ich alle meine Reflexionen und Arbeitsfortschritte des 
 
 # Thema/Modul
 
+In Zusammenarbeit mit Florian, Floriana und Olivia bilden wir das Team Bravo. Unsere Projektidee ist ein Fitness Verwaltung namens "FitnessV", die die Daten der User bezüglich Fitness/Sport etc. speichert, auswertet und als Diagramme anzeigt. Das Ziel ist es in diesem Modul, die klassischen Projektmanagement Methoden kennen zu lernen und sie parallel zu Scrum zu machen. In diesem Modul bin ich auch im Team der Scrum Master.
+
 # Arbeitstage
 
 ## 15.11.2016
 
 ### Heutige Arbeit
 
+Es ist der erste Tag des neuen Modules. Wir haben zusammen besprochen, ob wir nicht dieses Modul mit Scrum durchführen würden. Wir haben dazu ein spezielles matrixartiges Zeitdiagramm erstellt. Am Schluss haben wir alle fast einstimmig für den Scrum Teil entschieden.
+
 ### Gelernte Themen
+
+-
 
 ### Reflexion
 
+-
+
 ## 22.11.2016
+
+Heute haben wir angefangen die Gruppen zu bilden und die Projektidee
 
 ### Heutige Arbeit
 
