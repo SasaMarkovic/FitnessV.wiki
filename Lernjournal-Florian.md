@@ -2,7 +2,7 @@
 
 ## Ziele
 
-• Einführung in Projektplanung und Userstories
+* Einführung in Projektplanung und Userstories
 
 ## Erledigte Arbeit
 
@@ -17,22 +17,19 @@ Ich habe neu gelernt, wie man eine Userstory erstellt und wie diese aufgebaut si
 
 ## Ziele
 
-• Mockups und Design für das GUI erstellen und die Userstories fertig gestellt
+* Designing von FitnessV
+* Backend Überlegungen - Was wird gebraucht und wie werden wir es umsetzen
 
 ## Erledigte Arbeit
 
-Wir haben zuerst auf Papier aufgezeichnet, wie wir und das Programm vorstellen und später habe ich dazu die Mockups erstellt, damit man es alles dokumentieren kann und es nachvollziehen kann. Zusätzlich habe ich noch die Userstories fertig gestellt, damit wir alle diese beisammenhaben. Login-Page
+Ich habe mit Sasa überlegt was wir im Moment benötigen und wie wir all das umsetzen dazu haben wir eine kleine Skizze gemacht welche groben klassen es geben soll. Dabei haben wir versucht zu bedenken wie viel Zeit wir haben und so unsere Überlegungen nicht allzu weit zu führen. Es war uns wichtig einen Grundstein zu haben und zu wissen mit welchem Rahmen wir rechnen sollen.
+Ich habe auch noch einige Seiten mitgeholfen zu Designen dazu habe ich einige Mockups erstellt und wir konnten danach diskutieren welche Idee die beste ist oder ob jemand noch ein Feature gemacht hat welches wir un unsere Anforderungen tun sollen.
+Mir ist noch aufgefallen, dass wir noch keine UseCase-Diagramme haben und deswegen dies noch gemacht. [Diagramm]
 
-Auf dieser Seite kann man sich mit einem User und einem Password anmelden. Bei Fehleingaben, sollte eine Meldung erscheinen.   Diagramm
+## Was habe ich gelernt?
 
-Mit dem Diagramm wollen wir aufzeigen wie sich so der Kalorienverbrauch verändert hat in den letzten eingetragenen Tagen. Formular
-
-Hier kann man seine Angaben machen, damit man Ausrechnungen machen kann und diese zu einem späteren Zeitpunkt auswerten kann.
-
-Was habe ich gelernt?
-
-Viel habe ich nicht gelernt, da ich das meiste schon kannte, aber bei den Userstories habe ich immer wieder neue Themen kennengelernt, bei denen ich nicht wusste das sie relevant für Projekte sind.
-
+Ich habe gelernt wie man richtige Mockups erstellen kann und wie unterschiedlich einige Ansichten sind obwohl wir alle über das gleiche Gesprochen haben.
+Dazu habe ich auch noch einige Finessen und Details zu Klassendiagrammen gelernt.
 Was nützt mir das gelernte?
 
 Ich kann jetzt viel besser nachvollziehen, wie ein Projekt und eine Projektplanung in einer Organisation funktioniert. Was wusste ich vorher noch nicht? Ich kannte vieles der Userstory nicht und kann sicher später davon profieren.   Sprint 3
