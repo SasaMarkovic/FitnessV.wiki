@@ -32,25 +32,20 @@ Ich habe gelernt wie man richtige Mockups erstellen kann und wie unterschiedlich
 Dazu habe ich auch noch einige Finessen und Details zu Klassendiagrammen gelernt.
 Was nützt mir das gelernte?
 
-Ich kann jetzt viel besser nachvollziehen, wie ein Projekt und eine Projektplanung in einer Organisation funktioniert. Was wusste ich vorher noch nicht? Ich kannte vieles der Userstory nicht und kann sicher später davon profieren.   Sprint 3
+Ich kann jetzt viel besser nachvollziehen, wie ein Projekt und eine Projektplanung in einer Organisation funktioniert. Was wusste ich vorher noch nicht? Ich kannte vieles der Userstory nicht und kann sicher später davon profieren.
 
-Ziele
+# Sprint 3
 
-• Dokumentation fertigstellen und GUI erstellen
+## Ziele
 
-Erledigte Arbeit
+* Dokumentation fertigstellen
+* Prototyp erstellen
 
-Neben der Umsetzung der Mockups habe ich auch die Dokumentation vervollständigt und auf den neuesten Stand gebracht. Was habe ich gelernt? Ich habe im Internet ein wenig nachgeforscht, was wichtig sein könnte für eine Dokumentation nach der klassischen Art und da kamen Arbeitspakete und Risikoanalyse auf. Bei der Risikoanalyse kann man schon vor dem Programmieren eintragen, welche Funktionen Probleme bereiten können und wie hoch die Wahrscheinlichkeit ist, dass dies passiert.
+## Erledigte Arbeit
 
-  Bei den Arbeitspaketen gibt man alle Schritte an, die man in diesem Projekt erstellen muss. Man gliedert die einzelnen Aufträge in Arbeitspakete und gibt die Abhängigkeit zu einander an. Beschreibung Anfangsvoraussetzungen Ein Mockup, wo unsere Ideen in Bilder dargestellt sind. Ziele: (Ergebnisbeschreibung) • Damit wir später beim Erstellen des GUIs schneller und besser vorankommen, müssen wir eine Skizze erstellen. • Um die weiteren Frames zu gestalten, wäre ein Mockup sehr hilfreich. Aufwand zusammen: 4h Benötigte Mittel: Balsamiq und Notizblätter Meilenstein [JA/NEIN] Nein
+Ich habe hauptsächlich im Backend unseres Prototypen gearbeitet und dabei viele Klassen erstellt. Leider hatte ich dabei einige Probleme mit unserem Git. Ich konnte nicht Pullen oder Pushen weshalb ich einige mal mit anderen Möglichkeiten nachhelfen musst, wie hineinkopieren.
+Ich habe nicht am Frontend gearbeitet, da dies nicht mein Fachgebiet ist und so lieber den anderen den Vortritt lassen.
 
-Was nützt mir das gelernte?
+# Fazit
 
-Da wie auch mit Arbeitspaketen im Geschäft arbeiten, kann mir das dort sehr viel nützen. Was wusste ich vorher noch nicht? Ich kannte die Risikoanalyse und Arbeitspakete nur teilweise.  
-
-Fazit
-
-Im Grossen und Ganzen fand ich, dass dies das spannendste Modul war, weil wir viel Neues gelernt haben, dass wir später auch brauchen können. Wir konnten wieder in Scrum Teams arbeiten und das was wir im letzten Modul gelernt haben wieder anwenden, aber dazu haben wir auch die klassischen Methoden behandelt. Mit den Userstories haben wir herausgefunden, was für eine Organisation wichtig ist und welche Arbeiten erledigt werden müssen, damit man ein Projekt überhaupt anfangen kann. Vieles geht gerne vergessen und am liebsten würde man gerade anfangen zu programmieren und vergiesst, dass auch die Planung und Dokumentation wichtig sind. Ohne die Planung würde alles aus dem Ruder laufen und ohne die Dokumentationen hätte man grosse Schwierigkeiten, das Programm weiter in Betrieb zu halten ohne auf grosse Probleme zu stossen, weil man es nicht nachvollziehen kann.
- Add a custom footer
-Contact GitHub API Training Shop Blog About
-© 2017 GitHub, Inc. Terms Privacy Security Status Help
+Ich empfand es als ein tolles Projekt mit toller Teamarbeit. Die UserStorys wurden gut und sinnvoll aufgeteilt und ich konnte viel neues mitnehmen und so mich auch gut in das Team einbringen. Bei der umsetzung der UseCases empfand ich mich als Leader. Jedoch bei der Umsetzung des Prototypen konnte ich nicht besonders glänzen. Dies fand ich schade und ich hätte gerne mehr sinnvolles gemacht. Ich muss unbedingt darauf achten, dass ich meine Probleme mit GitHub unter Kontrolle bringe. 
