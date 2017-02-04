@@ -59,48 +59,39 @@ Heute ist der Anfang des ersten Sprints. Wir haben alle unsere Dokumente, die wi
 ### Gelernte Themen
 
 * Leitung im agilen Team
+* Materie von Targetprocess
 
 ### Reflexion
+
+Die 4 Stunden an sich verlief eigentlich ganz ruhig. Wir haben uns zusammen gesessen und die Userstories zuerst ins Targetprocess erfasst und später zusammen die Sprintplanung gemacht und gepokert (für die ersten 4 Userstories von Herrn Frey). Was aber nicht so gut lief, war die performance des Targetprocess oder respektive meine Konfiguration davon. Ich habe ausversehen am Anfang ein "Kanban" Board erstellt, als ein "Scrum" Board, was zu Anzeigefehlern gewandert ist. Ich habe dieses Problem erst zuhause bemerkt und das natürlich sofort behoben.
 
 ## 13.12.2016
 
 ### Heutige Arbeit
 
+Heute haben wir den ersten Release fertig gestellt, und zwar Release-RKW50. In diesem Release waren 4 Userstories von Herrn Frey geplant und diese haben wir dann im Team zusammen angeschaut. Heute haben wir dazu die Retrospektive gemacht und dann noch die neue Sprintplanung.
+
 ### Gelernte Themen
 
+* Timeboxing einhalten
+
 ### Reflexion
+
+Durch den Scrum Prozess habe ich gelernt, das Timeboxing sehr wichtig ist! Wir haben uns das erste Mal an den Timebox gehalten und hatten alles geklärt und dokumentiert. Negativ war aber, dass nicht alle ihre Dokumente nach der Richtigkeit geprüft haben, sondern das Dokument einfach mal fertig gestellt haben und keinen zweiten Leser dazu geholten haben, der das Dokument nach der Richtigkeit und Rechtschreibung/Grammatik prüft.
 
 ## 20.12.2016
 
 ### Heutige Arbeit
 
-### Gelernte Themen
-
-### Reflexion
-
-## 26.12.2016
-
-### Heutige Arbeit
+Heutige habe ich angefangen mit Florian die grobe Architektur des Prototypen aufzustellen. Wir haben uns darauf geeinigt kein Klassendiagramm zu erstellen, sondern ein Diagramm, das die Packages aufzeigt und die Klassen darin. Dazu habe ich Floriana und Olivia meine grobe Vorstellung des GUIs aufgezeigt (zeichnerisch auf ein Papier) und sie haben mir zugestimmt, dass es eine gute Idee wäre. In der letzten Stunde haben wir auch noch zusammen eine kleine Runde "Weekly Scrum" gemacht, wir haben uns darauf geeinigt ein "Weekly Scrum" zu machen, weil wir uns nur jede Woche sehen. Desweiteren sind in den nächsten zwei Wochen die Winterferien. Ich habe mir zum Ziel genommen meine Userstories fertig zu stellen.
 
 ### Gelernte Themen
 
-### Reflexion
-
-## 27.12.2016
-
-### Heutige Arbeit
-
-### Gelernte Themen
+* Verantwortung des Scrum Masters bezüglich Differenzen im Team
 
 ### Reflexion
 
-## 30.12.2016
-
-### Heutige Arbeit
-
-### Gelernte Themen
-
-### Reflexion
+Heute war ein eher stressiger Tag. Wir haben mit der Architektur sehr gestresst, weil wir so schnell wie möglich anfangen wollten (im Voraus). Wir hatten auch am Anfang Differenzen in der Sicht des Prototypen. Aber ich habe die Verantwortung als Scrum Masters übernommen und diese Differenzen durch ein spontanes Pokern aufgehoben und am Schluss waren alle zufrieden mit der Architektur (GUI und Backend).
 
 ## 07.01.2017
 
