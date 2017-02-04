@@ -24,27 +24,41 @@ Es ist der erste Tag des neuen Modules. Wir haben zusammen besprochen, ob wir ni
 
 ## 22.11.2016
 
-Heute haben wir angefangen die Gruppen zu bilden und die Projektidee
-
 ### Heutige Arbeit
+
+Heute haben wir angefangen die Gruppen zu bilden und eine Projektidee zu suchen. Als ganze Klasse haben wir zuerst einen Oberbegriff gesucht, wie zum Beispiel eben "Verwaltung", und dann aus diesem Oberbegriff haben wir eine Produktidee erstellt. Dazu hat das Team und ich bestummen, dass ich der Scrum Master in diesem Projekt sein werde. In der letzten Lektion haben wir angefangen an der Produktbeschreibung zu arbeiten.
 
 ### Gelernte Themen
 
+* Wie man eine Produktbeschreibung verfasst.
+
 ### Reflexion
+
+Es ist erst der Anfang des Projektes und ich habe jetzt schon gemerkt, dass nur ein Teil des Teams voll und ganz dabei sind. Deswegen versuche ich in den nächsten paar Modulstunden, dies zu ändern.
 
 ## 29.11.2016
 
 ### Heutige Arbeit
 
+Heute habe ich die Projektbeschreibung erstellt. Wir haben dazu angefangen die P-Ziele nach SMART zu definieren und allgemein uns mit den klassischen Management Methoden zu befassen. Desweiteren habe ich "schon" angefangen unser Github Repository und das Targetprocess aufzubauen.
+
 ### Gelernte Themen
 
+-
+
 ### Reflexion
+
+Man kann in der Anfangsphase eines Projektes nie identifizieren, was auf einen zukommt. Aber der heutige Tag verlief eigentlich sehr gut, weil alle etwas zu tun hatten und die Kommunikation im Team selber sehr solide und angenehm war/ist. Deshalb bezweifle ich, dass es irgendwelche Probleme im späteren Schritten auftauchen können. Desweiteren, habe ich mit meinem Team bezüglich der Arbeit geredet und sie gingen offen mit meiner Kritik um.
 
 ## 06.12.2016
 
 ### Heutige Arbeit
 
+Heute ist der Anfang des ersten Sprints. Wir haben alle unsere Dokumente, die wir bis heute erledigen mussten, erledigt und konnten deshalb voll und ganz auf die Sprintplanung konzentrieren. Wir haben dazu noch einige Userstories von Herrn Frey bekommen, in denen es um die klassischen Projektmanagement Methoden gingen. Die haben wir später alle ins Backlog geschrieben und 4 schon in den jetzigen Sprint/Release eingetragen. Desweiteren haben wir den Fragekatalog für die mündliche Prüfung bekommen und schon ein bisschen studiert (eindeutige Fragen schon beantwortet).
+
 ### Gelernte Themen
+
+* Leitung im agilen Team
 
 ### Reflexion
 
