@@ -16,5 +16,5 @@ Die andere für den Userspezifischen Teil. Unter anderem also die Settings oder 
 Im Control, dem Backend, werden alle Berechnungen gemacht. In diesen drei Klassen werden zum Beispiel der BMI berechnet oder der Kalorienverbrauch. Dazu gibt es je eine Klasse und den Controller über den man diese aufrufen kann.
 
 
-Dazu gibt es in unserer Dropbox ein Klassendiagramm: 
-Dokumente/Architektur/Grobe_Klassenarchitektur.png
+**Dazu gibt es in unserer Dropbox ein Klassendiagramm: **
+**Dokumente/Architektur/Grobe_Klassenarchitektur.png**
