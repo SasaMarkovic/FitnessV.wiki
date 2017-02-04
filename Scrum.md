@@ -48,9 +48,25 @@
 
 ### Was lief gut?
 
+* Architektur ist grob aber gut aufgebaut (Florian)
+
+* Die meisten Dokumente wurden wie in der letzten Retro mit 4 Augen angeschaut (Olivia)
+
+* Alle Userstories wurdem im Sprint erledigt (Sasa)
+
+* Alle Dokumente bezüglich Management des Projektes wurden erledigt (Floriana)
+
 ### Was lief schlecht?
 
+* Technische Probleme bezüglich Targetprocess Burndown Chart (Sasa)
+
+* Altlaste entdeckt (Github, .gitignore)
+
 ### Wie geht's weiter?
+
+* Bezüglich Targetprocess einen Supporter anschreiben.
+
+* .gitignore als Altlaste aufnehmen und im nächsten Sprint erledigen (Sasa oder Florian)
 
 ## 23. Januar (Release-RKW04)
 
@@ -65,9 +81,27 @@
 
 ### Was lief gut?
 
+* Implementation des Backends verlief schnell und gut (Florian)
+
+* Implementation des GUIs ist fertig gestellt worden (Floriana)
+
+* Alle Dokumente wurden fertig gestellt (Olivia)
+
+* Github Altlaste wurde fertig gestellt (Sasa)
+
+* Fragekatalog wurde fertig gestellt (Olivia)
+
 ### Was lief schlecht?
 
+* Targetprocess "Bug" konnte nicht gefixxt werden, weitere Altlast für Sasa -> Excel Burndown erstellen
+
+* Wenige Bugs im Programm entdeckt
+
 ### Wie geht's weiter?
+
+* Sasa erstellt die Burndowns von Hand (Excel)
+
+* Bug fixing
 
 ## 03. Februar (Release-Prototype)
 
@@ -82,9 +116,25 @@
 
 ### Was lief gut?
 
+* Video konnte erfolgreich abgeliefert werden (Sasa)
+
+* Alle Dokumente konnten erfolgreich abgeliefert werden (Floriana)
+
+* Das Wiki konnte fertig gestellt werden (Florian)
+
+* Keine Altlasten mehr (Olivia)
+
 ### Was lief schlecht?
 
+* Verzögerungen im Bezug auf Sony Vegas (Sasa)
+
+* Kompetenzen im Videobereich mussten zuerst erweitert werden (Sasa)
+
+* Wiki Aufgaben wurden nicht gut verteilt (Olivia)
+
 ### Wie geht's weiter?
+
+-
 
 # Release(Targetprocess)
 
